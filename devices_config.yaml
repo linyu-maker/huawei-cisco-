@@ -1,0 +1,15 @@
+devices:
+  - ip: "192.168.1.1"
+    username: "admin"
+    encrypted_password: "your_encrypted_password_here"
+    device_type: "huawei"
+    port: 22
+    timeout: 30
+    max_retries: 3
+  - ip: "192.168.1.2"
+    username: "admin"
+    encrypted_password: "your_encrypted_password_here"
+    device_type: "cisco"
+    port: 22
+    timeout: 30
+    max_retries: 3
